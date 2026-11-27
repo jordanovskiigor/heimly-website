@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find professionals - Heimly</title>
+  <meta name="description" content="Browse verified local professionals and find help in your language.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Wix+Madefor+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="Heimly home">
+        <span>heimly</span>
+        <small>Feel at home</small>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="index.html#professionals">For Professionals</a>
+        <a href="index.html#footer">Help</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="language" type="button" aria-label="Change language">
+          <span class="material-symbols-outlined">language</span><span>EN</span>
+        </button>
+        <button class="login" type="button">Log in</button>
+        <button class="signup" type="button">Sign up</button>
+        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#how-it-works">How it works</a>
+      <a href="index.html#professionals">For Professionals</a>
+      <a href="index.html#footer">Help</a>
+    </nav>
+  </header>
+
+  <main class="results-page">
+    <a class="back-link" href="index.html#services">
+      <span class="material-symbols-outlined">arrow_back</span> Browse all services
+    </a>
+    <div class="results-heading">
+      <div>
+        <p class="results-kicker">VERIFIED LOCAL PROFESSIONALS</p>
+        <h1 id="results-title">Find a professional</h1>
+        <p>Compare trusted experts and find the right help for you.</p>
+      </div>
+      <span class="results-count" id="results-count" aria-live="polite"></span>
+    </div>
+
+    <form class="filter-panel" id="filters-form">
+      <label class="filter-search">
+        <span class="material-symbols-outlined">search</span>
+        <span class="sr-only">Search professionals</span>
+        <input id="provider-search" type="search" placeholder="Search by name or specialty">
+      </label>
+      <label class="filter-control">
+        <span>City</span>
+        <select id="city-filter" aria-label="Filter by city">
+          <option value="all">All cities</option>
+          <option>Berlin</option>
+          <option>Munich</option>
+          <option>Hamburg</option>
+          <option>Frankfurt</option>
+          <option>Cologne</option>
+        </select>
+      </label>
+      <label class="filter-control">
+        <span>Language</span>
+        <select id="language-filter" aria-label="Filter by language">
+          <option value="all">All languages</option>
+          <option>Arabic</option>
+          <option>German</option>
+          <option>Russian</option>
+          <option>Turkish</option>
+          <option>Ukrainian</option>
+        </select>
+      </label>
+      <button class="clear-filters" id="clear-filters" type="button">Clear filters</button>
+    </form>
+
+    <div class="results-layout">
+      <aside class="results-aside">
+        <h2>Why Heimly?</h2>
+        <p><span class="material-symbols-outlined fill">verified_user</span> Verified credentials</p>
+        <p><span class="material-symbols-outlined">reviews</span> Reviews from real clients</p>
+        <p><span class="material-symbols-outlined">forum</span> Speak your language</p>
+        <div class="aside-note">Your next step should feel simple. Compare profiles and contact the professional who fits your needs.</div>
+      </aside>
+      <section class="results-list" aria-label="Professionals">
+        <div class="results-list-heading">
+          <h2>Available professionals</h2>
+          <span>Recommended</span>
+        </div>
+        <div id="provider-list" class="provider-list"></div>
+        <div id="empty-results" class="empty-results" hidden>
+          <span class="material-symbols-outlined">search_off</span>
+          <h3>No matching professionals</h3>
+          <p>Try changing your city, language, or search terms.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="footer">
+    <div><strong>heimly GmbH · Berlin</strong><span>Trusted help for life in Germany.</span></div>
+    <nav aria-label="Footer navigation">
+      <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Imprint</a>
+    </nav>
+  </footer>
+  <script src="service-results.js"></script>
+</body>
+</html>

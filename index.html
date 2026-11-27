@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heimly - Feel at home</title>
+  <meta name="description" content="Find trusted professionals in Germany who speak your language.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Wix+Madefor+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="nav-wrap">
+      <a class="brand" href="#" aria-label="Heimly home">
+        <span>heimly</span>
+        <small>Feel at home</small>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#professionals">For Professionals</a>
+        <a href="#footer">Help</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="language" type="button" aria-label="Change language">
+          <span class="material-symbols-outlined">language</span>
+          <span>EN</span>
+        </button>
+        <button class="login" type="button">Log in</button>
+        <button class="signup" type="button">Sign up</button>
+        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#services">Services</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#professionals">For Professionals</a>
+      <a href="#footer">Help</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="eyebrow">
+          <span class="material-symbols-outlined fill">verified</span>
+          4,200+ verified experts in Germany
+        </div>
+        <h1>Professional help in your language</h1>
+        <p>Connecting you with reliable professionals who speak your language, making everyday life in Germany easier.</p>
+
+        <form class="search-bar" id="search-form" role="search">
+          <label class="service-field">
+            <span class="material-symbols-outlined">search</span>
+            <span class="sr-only">What service do you need?</span>
+            <input id="service-search" type="search" placeholder="Tax advisor, lawyer, electrician...">
+          </label>
+          <label class="city-field">
+            <span class="material-symbols-outlined">location_on</span>
+            <span class="sr-only">City</span>
+            <select id="city-select" aria-label="City">
+              <option>Berlin</option>
+              <option>Munich</option>
+              <option>Hamburg</option>
+              <option>Frankfurt</option>
+              <option>Cologne</option>
+            </select>
+          </label>
+          <button type="submit">Search</button>
+        </form>
+
+        <div class="language-filters" aria-label="Preferred language">
+          <span>Preferred language:</span>
+          <button class="active" type="button" data-language="all" aria-pressed="true">All</button>
+          <button type="button" data-language="Turkish" aria-pressed="false">Turkish</button>
+          <button type="button" data-language="Ukrainian" aria-pressed="false">Ukrainian</button>
+          <button type="button" data-language="Arabic" aria-pressed="false">Arabic</button>
+          <button type="button" data-language="Russian" aria-pressed="false">Russian</button>
+          <button class="more-language" type="button">
+            <span class="material-symbols-outlined">add</span>
+            More
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust" id="how-it-works">
+      <div class="trust-item">
+        <span class="material-symbols-outlined fill green">verified_user</span>
+        <div>
+          <h3>Verified Credentials</h3>
+          <p>ID and German license checks before listing.</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="material-symbols-outlined">reviews</span>
+        <div>
+          <h3>Confirmed Client Reviews</h3>
+          <p>Ratings from completed consultations and jobs.</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="material-symbols-outlined">forum</span>
+        <div>
+          <h3>Direct Native Chat</h3>
+          <p>Message directly in your language.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="section-heading">
+        <div>
+          <h2>Browse by service</h2>
+          <p>Find the right professional for everyday needs.</p>
+        </div>
+      </div>
+      <div class="service-grid">
+        <a class="service-card" href="service-results.html?service=Taxes%20%26%20Finance" data-service="Taxes & Finance">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">account_balance</span></span><b>1,180</b></div>
+          <div><h3>Taxes &amp; Finance</h3><p>Tax advisors, bookkeeping, and financial planning.</p></div>
+          <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
+        </a>
+        <a class="service-card" href="service-results.html?service=Lawyers" data-service="Lawyers">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">gavel</span></span><b>840</b></div>
+          <div><h3>Lawyers</h3><p>Employment, tenancy, and family legal counsel.</p></div>
+          <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
+        </a>
+        <a class="service-card" href="service-results.html?service=Handymen" data-service="Handymen">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">handyman</span></span><b>1,490</b></div>
+          <div><h3>Handymen</h3><p>Certified electricians, plumbers, and home repair.</p></div>
+          <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
+        </a>
+        <a class="service-card" href="service-results.html?service=Immigration" data-service="Immigration">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">badge</span></span><b>690</b></div>
+          <div><h3>Immigration</h3><p>Visa applications, permits, and Anmeldungen.</p></div>
+          <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="professionals" id="professionals">
+      <div class="section-heading">
+        <div>
+          <h2>Popular professionals in <span id="current-city">Berlin</span></h2>
+          <p>Available for consultations this week.</p>
+        </div>
+        <button class="view-all" type="button">View all results <span class="material-symbols-outlined">arrow_forward</span></button>
+      </div>
+
+      <div class="professional-grid" id="professional-grid">
+        <article class="pro-card" data-languages="Turkish,German" data-name="Ayşe Demir" data-service="Taxes & Finance">
+          <div class="pro-main">
+            <div class="avatar avatar-one">AD</div>
+            <div class="pro-info">
+              <div class="name-row"><h3>Ayşe Demir</h3><span class="verified"><span class="material-symbols-outlined fill">verified</span> Verified</span></div>
+              <p>Tax Consultant · Berlin</p>
+              <div class="rating"><span class="material-symbols-outlined fill">star</span><b>4.9</b><span>· 120 reviews</span></div>
+            </div>
+          </div>
+          <div class="pro-footer"><div class="tags"><span>Turkish</span><span>German</span></div><button type="button">View profile <span class="material-symbols-outlined">arrow_forward</span></button></div>
+        </article>
+        <article class="pro-card" data-languages="Turkish,German" data-name="Serkan Yılmaz" data-service="Lawyers">
+          <div class="pro-main">
+            <div class="avatar avatar-two">SY</div>
+            <div class="pro-info">
+              <div class="name-row"><h3>Serkan Yılmaz</h3><span class="verified"><span class="material-symbols-outlined fill">verified</span> Verified</span></div>
+              <p>Immigration Lawyer · Berlin</p>
+              <div class="rating"><span class="material-symbols-outlined fill">star</span><b>4.8</b><span>· 98 reviews</span></div>
+            </div>
+          </div>
+          <div class="pro-footer"><div class="tags"><span>Turkish</span><span>German</span></div><button type="button">View profile <span class="material-symbols-outlined">arrow_forward</span></button></div>
+        </article>
+        <article class="pro-card" data-languages="Turkish,German" data-name="Murat Kaya" data-service="Handymen">
+          <div class="pro-main">
+            <div class="avatar avatar-three">MK</div>
+            <div class="pro-info">
+              <div class="name-row"><h3>Murat Kaya</h3><span class="verified"><span class="material-symbols-outlined fill">verified</span> Verified</span></div>
+              <p>Master Electrician · Berlin</p>
+              <div class="rating"><span class="material-symbols-outlined fill">star</span><b>4.8</b><span>· 75 reviews</span></div>
+            </div>
+          </div>
+          <div class="pro-footer"><div class="tags"><span>Turkish</span><span>German</span></div><button type="button">View profile <span class="material-symbols-outlined">arrow_forward</span></button></div>
+        </article>
+      </div>
+      <p class="no-results" id="no-results" hidden>No professionals match this search yet.</p>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div>
+      <strong>heimly GmbH · Berlin</strong>
+      <span>Trusted help for life in Germany.</span>
+    </div>
+    <nav aria-label="Footer navigation">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Imprint</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
