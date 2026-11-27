@@ -65,7 +65,6 @@ document.querySelector("#search-form").addEventListener("submit", (event) => {
 
 const categoryGrid = document.querySelector("#service-grid");
 const categoryToggle = document.querySelector(".show-categories");
-const mobileCategories = window.matchMedia("(max-width: 480px)");
 const allCategoryCards = [...categoryGrid.querySelectorAll(".service-card")];
 let categoriesExpanded = false;
 
@@ -75,27 +74,8 @@ function visibleCategoryHeight(count) {
   return lastVisibleCard.getBoundingClientRect().bottom - gridTop;
 }
 
-function syncCategoryLayout() {
-  if (!mobileCategories.matches) {
-    document.body.classList.remove("mobile-categories");
-    categoryGrid.style.maxHeight = "";
-    categoryGrid.style.overflow = "";
-    categoryGrid.inert = false;
-    allCategoryCards.forEach((card) => {
-      card.inert = false;
-      card.removeAttribute("aria-hidden");
-    });
-    categoryToggle.setAttribute("aria-expanded", "false");
-    categoryToggle.querySelector(".show-categories-label").textContent = "See all 12 categories";
-    categoriesExpanded = false;
-    return;
-  }
-
-  document.body.classList.add("mobile-categories");
-  categoryGrid.style.overflow = "hidden";
-  categoriesExpanded = categoryToggle.getAttribute("aria-expanded") === "true";
-  categoryGrid.style.maxHeight = `${categoriesExpanded ? categoryGrid.scrollHeight : visibleCategoryHeight(4)}px`;
-  categoryGrid.inert = false;
+function updateCategoryDisclosure() {
+  categoryGrid.classList.toggle("collapsed", !categoriesExpanded);
   allCategoryCards.forEach((card, index) => {
     const collapsed = !categoriesExpanded && index >= 4;
     card.inert = collapsed;
@@ -105,30 +85,18 @@ function syncCategoryLayout() {
   categoryToggle.setAttribute("aria-expanded", String(categoriesExpanded));
   categoryToggle.querySelector(".show-categories-label").textContent =
     categoriesExpanded ? "Show fewer categories" : "See all 12 categories";
+  categoryGrid.style.maxHeight = `${categoriesExpanded ? categoryGrid.scrollHeight : visibleCategoryHeight(4)}px`;
 }
 
 categoryToggle.addEventListener("click", () => {
   categoriesExpanded = !categoriesExpanded;
-  categoryToggle.setAttribute("aria-expanded", String(categoriesExpanded));
-  categoryToggle.querySelector(".show-categories-label").textContent =
-    categoriesExpanded ? "Show fewer categories" : "See all 12 categories";
-  categoryGrid.inert = false;
-  allCategoryCards.forEach((card, index) => {
-    const collapsed = !categoriesExpanded && index >= 4;
-    card.inert = collapsed;
-    if (collapsed) card.setAttribute("aria-hidden", "true");
-    else card.removeAttribute("aria-hidden");
-  });
-  categoryGrid.style.maxHeight = `${categoriesExpanded ? categoryGrid.scrollHeight : visibleCategoryHeight(4)}px`;
+  updateCategoryDisclosure();
 });
 
-mobileCategories.addEventListener("change", syncCategoryLayout);
 window.addEventListener("resize", () => {
-  if (mobileCategories.matches) {
-    categoryGrid.style.maxHeight = `${categoriesExpanded ? categoryGrid.scrollHeight : visibleCategoryHeight(4)}px`;
-  }
+  categoryGrid.style.maxHeight = `${categoriesExpanded ? categoryGrid.scrollHeight : visibleCategoryHeight(4)}px`;
 });
-syncCategoryLayout();
+updateCategoryDisclosure();
 
 document.querySelectorAll(".pro-footer button").forEach((button) => {
   button.addEventListener("click", () => {
