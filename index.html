@@ -27,10 +27,19 @@
       </nav>
 
       <div class="nav-actions">
-        <button class="language" type="button" aria-label="Change language">
-          <span class="material-symbols-outlined">language</span>
-          <span>EN</span>
-        </button>
+        <label class="language">
+          <span class="material-symbols-outlined" aria-hidden="true">language</span>
+          <span class="sr-only">Select display language</span>
+          <select class="language-select" aria-label="Select display language">
+            <option>English</option>
+            <option>German</option>
+            <option>Turkish</option>
+            <option>Hindi</option>
+            <option>Croatian</option>
+            <option>Ukrainian</option>
+          </select>
+          <span class="material-symbols-outlined language-chevron" aria-hidden="true">expand_more</span>
+        </label>
         <button class="login" type="button">Log in</button>
         <button class="signup" type="button">Sign up</button>
         <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
@@ -80,14 +89,12 @@
         <div class="language-filters" aria-label="Preferred language">
           <span>Preferred language:</span>
           <button class="active" type="button" data-language="all" aria-pressed="true">All</button>
+          <button type="button" data-language="English" aria-pressed="false">English</button>
+          <button type="button" data-language="German" aria-pressed="false">German</button>
           <button type="button" data-language="Turkish" aria-pressed="false">Turkish</button>
+          <button type="button" data-language="Hindi" aria-pressed="false">Hindi</button>
+          <button type="button" data-language="Croatian" aria-pressed="false">Croatian</button>
           <button type="button" data-language="Ukrainian" aria-pressed="false">Ukrainian</button>
-          <button type="button" data-language="Arabic" aria-pressed="false">Arabic</button>
-          <button type="button" data-language="Russian" aria-pressed="false">Russian</button>
-          <button class="more-language" type="button">
-            <span class="material-symbols-outlined">add</span>
-            More
-          </button>
         </div>
       </div>
     </section>
@@ -123,72 +130,116 @@
           <p>Find the right professional for everyday needs.</p>
         </div>
       </div>
-      <div class="service-grid">
-        <a class="service-card" href="service-results.html?service=Taxes%20%26%20Finance" data-service="Taxes & Finance">
-          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">account_balance</span></span><b>1,180</b></div>
-          <div><h3>Taxes &amp; Finance</h3><p>Tax advisors, bookkeeping, and financial planning.</p></div>
+      <div class="service-grid" id="service-grid">
+        <a class="service-card" href="service-results.html?service=Home%20Repairs%20%26%20Handyman%20Services" data-service="Home Repairs & Handyman Services">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">handyman</span></span><b>01</b></div>
+          <div><h3>Home Repairs &amp; Handyman Services</h3><p>Furniture assembly, small repairs, fixing door handles, hanging shelves and pictures.</p></div>
           <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
         </a>
-        <a class="service-card" href="service-results.html?service=Lawyers" data-service="Lawyers">
-          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">gavel</span></span><b>840</b></div>
-          <div><h3>Lawyers</h3><p>Employment, tenancy, and family legal counsel.</p></div>
+        <a class="service-card" href="service-results.html?service=Cleaning%20%26%20Household%20Tasks" data-service="Cleaning & Household Tasks">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">cleaning_services</span></span><b>02</b></div>
+          <div><h3>Cleaning &amp; Household Tasks</h3><p>House cleaning, window cleaning, ironing, organizing and garage cleaning.</p></div>
           <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
         </a>
-        <a class="service-card" href="service-results.html?service=Handymen" data-service="Handymen">
-          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">handyman</span></span><b>1,490</b></div>
-          <div><h3>Handymen</h3><p>Certified electricians, plumbers, and home repair.</p></div>
+        <a class="service-card" href="service-results.html?service=Garden%20%26%20Outdoor%20Services" data-service="Garden & Outdoor Services">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">yard</span></span><b>03</b></div>
+          <div><h3>Garden &amp; Outdoor Services</h3><p>Lawn mowing, watering plants, leaf collection, garden maintenance and snow removal.</p></div>
           <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
         </a>
-        <a class="service-card" href="service-results.html?service=Immigration" data-service="Immigration">
-          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">badge</span></span><b>690</b></div>
-          <div><h3>Immigration</h3><p>Visa applications, permits, and Anmeldungen.</p></div>
+        <a class="service-card" href="service-results.html?service=Moving%20%26%20Transport%20Assistance" data-service="Moving & Transport Assistance">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">local_shipping</span></span><b>04</b></div>
+          <div><h3>Moving &amp; Transport Assistance</h3><p>Carrying furniture, moving boxes, loading and unloading, and helping with relocations.</p></div>
+          <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
+        </a>
+        <a class="service-card" href="service-results.html?service=Senior%20Assistance%20%26%20Everyday%20Support" data-service="Senior Assistance & Everyday Support">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">volunteer_activism</span></span><b>05</b></div>
+          <div><h3>Senior Assistance &amp; Everyday Support</h3><p>Grocery shopping, carrying bags, accompanying seniors to appointments, walks and daily assistance.</p></div>
+          <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
+        </a>
+        <a class="service-card" href="service-results.html?service=Pet%20Services" data-service="Pet Services">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">pets</span></span><b>06</b></div>
+          <div><h3>Pet Services</h3><p>Dog walking, feeding pets and pet sitting.</p></div>
+          <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
+        </a>
+        <a class="service-card" href="service-results.html?service=Technology%20%26%20Digital%20Help" data-service="Technology & Digital Help">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">devices</span></span><b>07</b></div>
+          <div><h3>Technology &amp; Digital Help</h3><p>Setting up phones, computers, Wi-Fi, TVs and printers, and providing basic digital assistance.</p></div>
+          <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
+        </a>
+        <a class="service-card" href="service-results.html?service=Tutoring%20%26%20Learning%20Support" data-service="Tutoring & Learning Support">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">school</span></span><b>08</b></div>
+          <div><h3>Tutoring &amp; Learning Support</h3><p>Language lessons, school tutoring, mathematics, exam preparation and computer skills.</p></div>
+          <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
+        </a>
+        <a class="service-card" href="service-results.html?service=Errands%20%26%20Personal%20Assistance" data-service="Errands & Personal Assistance">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">shopping_bag</span></span><b>09</b></div>
+          <div><h3>Errands &amp; Personal Assistance</h3><p>Grocery shopping, parcel collection, picking up items and other everyday errands.</p></div>
+          <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
+        </a>
+        <a class="service-card" href="service-results.html?service=Assembly%20%26%20Installation" data-service="Assembly & Installation">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">chair</span></span><b>10</b></div>
+          <div><h3>Assembly &amp; Installation</h3><p>Assembling furniture, beds, desks, wardrobes and installing curtains.</p></div>
+          <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
+        </a>
+        <a class="service-card" href="service-results.html?service=Painting%20%26%20Home%20Improvement" data-service="Painting & Home Improvement">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">format_paint</span></span><b>11</b></div>
+          <div><h3>Painting &amp; Home Improvement</h3><p>Small painting jobs, wall touch-ups, simple decoration and DIY assistance.</p></div>
+          <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
+        </a>
+        <a class="service-card" href="service-results.html?service=Event%20%26%20Seasonal%20Help" data-service="Event & Seasonal Help">
+          <div class="card-top"><span class="service-icon"><span class="material-symbols-outlined">celebration</span></span><b>12</b></div>
+          <div><h3>Event &amp; Seasonal Help</h3><p>Event setup, arranging tables and chairs, decorations, seasonal gardening and cleanup.</p></div>
           <span class="explore">Explore <span class="material-symbols-outlined">arrow_forward</span></span>
         </a>
       </div>
+      <button class="show-categories" type="button" aria-expanded="false" aria-controls="service-grid">
+        <span class="show-categories-label">See all 12 categories</span>
+        <span class="material-symbols-outlined">expand_more</span>
+      </button>
     </section>
 
     <section class="professionals" id="professionals">
       <div class="section-heading">
         <div>
-          <h2>Popular professionals in <span id="current-city">Berlin</span></h2>
-          <p>Available for consultations this week.</p>
+          <h2>Popular local helpers in <span id="current-city">Berlin</span></h2>
+          <p>Available for everyday tasks this week.</p>
         </div>
         <button class="view-all" type="button">View all results <span class="material-symbols-outlined">arrow_forward</span></button>
       </div>
 
       <div class="professional-grid" id="professional-grid">
-        <article class="pro-card" data-languages="Turkish,German" data-name="Ayşe Demir" data-service="Taxes & Finance">
+        <article class="pro-card" data-languages="Turkish,German" data-name="Ayşe Demir" data-service="Cleaning & Household Tasks">
           <div class="pro-main">
             <div class="avatar avatar-one">AD</div>
             <div class="pro-info">
               <div class="name-row"><h3>Ayşe Demir</h3><span class="verified"><span class="material-symbols-outlined fill">verified</span> Verified</span></div>
-              <p>Tax Consultant · Berlin</p>
+              <p>Home Cleaner · Berlin</p>
               <div class="rating"><span class="material-symbols-outlined fill">star</span><b>4.9</b><span>· 120 reviews</span></div>
             </div>
           </div>
           <div class="pro-footer"><div class="tags"><span>Turkish</span><span>German</span></div><button type="button">View profile <span class="material-symbols-outlined">arrow_forward</span></button></div>
         </article>
-        <article class="pro-card" data-languages="Turkish,German" data-name="Serkan Yılmaz" data-service="Lawyers">
+        <article class="pro-card" data-languages="Ukrainian,German" data-name="Serkan Yılmaz" data-service="Pet Services">
           <div class="pro-main">
             <div class="avatar avatar-two">SY</div>
             <div class="pro-info">
               <div class="name-row"><h3>Serkan Yılmaz</h3><span class="verified"><span class="material-symbols-outlined fill">verified</span> Verified</span></div>
-              <p>Immigration Lawyer · Berlin</p>
+              <p>Dog Walker &amp; Pet Sitter · Berlin</p>
               <div class="rating"><span class="material-symbols-outlined fill">star</span><b>4.8</b><span>· 98 reviews</span></div>
             </div>
           </div>
-          <div class="pro-footer"><div class="tags"><span>Turkish</span><span>German</span></div><button type="button">View profile <span class="material-symbols-outlined">arrow_forward</span></button></div>
+          <div class="pro-footer"><div class="tags"><span>Ukrainian</span><span>German</span></div><button type="button">View profile <span class="material-symbols-outlined">arrow_forward</span></button></div>
         </article>
-        <article class="pro-card" data-languages="Turkish,German" data-name="Murat Kaya" data-service="Handymen">
+        <article class="pro-card" data-languages="English,Hindi,Croatian,German" data-name="Murat Kaya" data-service="Home Repairs & Handyman Services">
           <div class="pro-main">
             <div class="avatar avatar-three">MK</div>
             <div class="pro-info">
               <div class="name-row"><h3>Murat Kaya</h3><span class="verified"><span class="material-symbols-outlined fill">verified</span> Verified</span></div>
-              <p>Master Electrician · Berlin</p>
+              <p>Home Repair Specialist · Berlin</p>
               <div class="rating"><span class="material-symbols-outlined fill">star</span><b>4.8</b><span>· 75 reviews</span></div>
             </div>
           </div>
-          <div class="pro-footer"><div class="tags"><span>Turkish</span><span>German</span></div><button type="button">View profile <span class="material-symbols-outlined">arrow_forward</span></button></div>
+          <div class="pro-footer"><div class="tags"><span>Hindi</span><span>Croatian</span><span>English</span></div><button type="button">View profile <span class="material-symbols-outlined">arrow_forward</span></button></div>
         </article>
       </div>
       <p class="no-results" id="no-results" hidden>No professionals match this search yet.</p>

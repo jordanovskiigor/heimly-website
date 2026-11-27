@@ -25,9 +25,19 @@
         <a href="index.html#footer">Help</a>
       </nav>
       <div class="nav-actions">
-        <button class="language" type="button" aria-label="Change language">
-          <span class="material-symbols-outlined">language</span><span>EN</span>
-        </button>
+        <label class="language">
+          <span class="material-symbols-outlined" aria-hidden="true">language</span>
+          <span class="sr-only">Select display language</span>
+          <select class="language-select" aria-label="Select display language">
+            <option>English</option>
+            <option>German</option>
+            <option>Turkish</option>
+            <option>Hindi</option>
+            <option>Croatian</option>
+            <option>Ukrainian</option>
+          </select>
+          <span class="material-symbols-outlined language-chevron" aria-hidden="true">expand_more</span>
+        </label>
         <button class="login" type="button">Log in</button>
         <button class="signup" type="button">Sign up</button>
         <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
@@ -77,10 +87,11 @@
         <span>Language</span>
         <select id="language-filter" aria-label="Filter by language">
           <option value="all">All languages</option>
-          <option>Arabic</option>
+          <option>English</option>
           <option>German</option>
-          <option>Russian</option>
           <option>Turkish</option>
+          <option>Hindi</option>
+          <option>Croatian</option>
           <option>Ukrainian</option>
         </select>
       </label>

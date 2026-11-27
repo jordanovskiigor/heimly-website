@@ -1,19 +1,44 @@
 const providers = [
-  { name: "Ayşe Demir", initials: "AD", role: "Tax Consultant", city: "Berlin", languages: ["Turkish", "German"], rating: "4.9", reviews: 120, service: "Taxes & Finance", color: "avatar-one" },
-  { name: "Lena Kovalenko", initials: "LK", role: "Tax Advisor", city: "Hamburg", languages: ["Ukrainian", "German", "Russian"], rating: "4.9", reviews: 86, service: "Taxes & Finance", color: "avatar-four" },
-  { name: "Omar Haddad", initials: "OH", role: "Bookkeeper", city: "Frankfurt", languages: ["Arabic", "German"], rating: "4.8", reviews: 64, service: "Taxes & Finance", color: "avatar-five" },
-  { name: "Serkan Yılmaz", initials: "SY", role: "Immigration Lawyer", city: "Berlin", languages: ["Turkish", "German"], rating: "4.8", reviews: 98, service: "Lawyers", color: "avatar-two" },
-  { name: "Nadia Petrenko", initials: "NP", role: "Family Lawyer", city: "Munich", languages: ["Ukrainian", "Russian", "German"], rating: "4.9", reviews: 73, service: "Lawyers", color: "avatar-four" },
-  { name: "Mariam Khalil", initials: "MK", role: "Employment Lawyer", city: "Cologne", languages: ["Arabic", "German"], rating: "4.7", reviews: 51, service: "Lawyers", color: "avatar-five" },
-  { name: "Murat Kaya", initials: "MK", role: "Master Electrician", city: "Berlin", languages: ["Turkish", "German"], rating: "4.8", reviews: 75, service: "Handymen", color: "avatar-three" },
-  { name: "Dmytro Shevchenko", initials: "DS", role: "Plumber", city: "Hamburg", languages: ["Ukrainian", "German"], rating: "4.9", reviews: 44, service: "Handymen", color: "avatar-four" },
-  { name: "Yusuf Arslan", initials: "YA", role: "Home Repair Specialist", city: "Munich", languages: ["Turkish", "German"], rating: "4.7", reviews: 62, service: "Handymen", color: "avatar-five" },
-  { name: "Serkan Yılmaz", initials: "SY", role: "Immigration Lawyer", city: "Berlin", languages: ["Turkish", "German"], rating: "4.8", reviews: 98, service: "Immigration", color: "avatar-two" },
-  { name: "Lena Kovalenko", initials: "LK", role: "Residence Permit Advisor", city: "Hamburg", languages: ["Ukrainian", "German", "Russian"], rating: "4.9", reviews: 86, service: "Immigration", color: "avatar-four" },
-  { name: "Omar Haddad", initials: "OH", role: "Visa Consultant", city: "Frankfurt", languages: ["Arabic", "German"], rating: "4.8", reviews: 64, service: "Immigration", color: "avatar-five" },
+  { name: "Murat Kaya", initials: "MK", role: "Home Repair Specialist", city: "Berlin", languages: ["Turkish", "German"], rating: "4.9", reviews: 75, service: "Home Repairs & Handyman Services", color: "avatar-three" },
+  { name: "Yusuf Arslan", initials: "YA", role: "Handyman & Furniture Assembler", city: "Munich", languages: ["Hindi", "German"], rating: "4.8", reviews: 62, service: "Home Repairs & Handyman Services", color: "avatar-five" },
+  { name: "Ayşe Demir", initials: "AD", role: "Home Cleaner", city: "Berlin", languages: ["Turkish", "German"], rating: "4.9", reviews: 120, service: "Cleaning & Household Tasks", color: "avatar-one" },
+  { name: "Mariam Khalil", initials: "MK", role: "Home & Window Cleaner", city: "Cologne", languages: ["Croatian", "German"], rating: "4.8", reviews: 51, service: "Cleaning & Household Tasks", color: "avatar-five" },
+  { name: "Lena Kovalenko", initials: "LK", role: "Garden Maintenance Helper", city: "Hamburg", languages: ["Ukrainian", "German", "Russian"], rating: "4.9", reviews: 86, service: "Garden & Outdoor Services", color: "avatar-four" },
+  { name: "Dmytro Shevchenko", initials: "DS", role: "Gardener & Snow Removal", city: "Hamburg", languages: ["Croatian", "German"], rating: "4.8", reviews: 44, service: "Garden & Outdoor Services", color: "avatar-four" },
+  { name: "Omar Haddad", initials: "OH", role: "Moving Assistant", city: "Frankfurt", languages: ["Hindi", "German"], rating: "4.8", reviews: 64, service: "Moving & Transport Assistance", color: "avatar-five" },
+  { name: "Yusuf Arslan", initials: "YA", role: "Furniture Moving Helper", city: "Munich", languages: ["Turkish", "German"], rating: "4.7", reviews: 62, service: "Moving & Transport Assistance", color: "avatar-three" },
+  { name: "Nadia Petrenko", initials: "NP", role: "Senior Companion", city: "Munich", languages: ["Ukrainian", "Russian", "German"], rating: "4.9", reviews: 73, service: "Senior Assistance & Everyday Support", color: "avatar-four" },
+  { name: "Mariam Khalil", initials: "MK", role: "Everyday Support Assistant", city: "Cologne", languages: ["Croatian", "German"], rating: "4.8", reviews: 51, service: "Senior Assistance & Everyday Support", color: "avatar-five" },
+  { name: "Lena Kovalenko", initials: "LK", role: "Dog Walker & Pet Sitter", city: "Hamburg", languages: ["Ukrainian", "German", "Russian"], rating: "4.9", reviews: 86, service: "Pet Services", color: "avatar-four" },
+  { name: "Ayşe Demir", initials: "AD", role: "Pet Sitter", city: "Berlin", languages: ["Turkish", "German"], rating: "4.9", reviews: 120, service: "Pet Services", color: "avatar-one" },
+  { name: "Kai Fischer", initials: "KF", role: "Home Technology Helper", city: "Berlin", languages: ["German", "English"], rating: "4.8", reviews: 57, service: "Technology & Digital Help", color: "avatar-two" },
+  { name: "Omar Haddad", initials: "OH", role: "Computer & Wi-Fi Setup", city: "Frankfurt", languages: ["Hindi", "German"], rating: "4.8", reviews: 64, service: "Technology & Digital Help", color: "avatar-five" },
+  { name: "Nadia Petrenko", initials: "NP", role: "Language Tutor", city: "Munich", languages: ["Ukrainian", "Russian", "German"], rating: "4.9", reviews: 73, service: "Tutoring & Learning Support", color: "avatar-four" },
+  { name: "Kai Fischer", initials: "KF", role: "Math & Computer Skills Tutor", city: "Berlin", languages: ["German", "English"], rating: "4.8", reviews: 57, service: "Tutoring & Learning Support", color: "avatar-two" },
+  { name: "Mariam Khalil", initials: "MK", role: "Personal Errands Assistant", city: "Cologne", languages: ["Croatian", "German"], rating: "4.8", reviews: 51, service: "Errands & Personal Assistance", color: "avatar-five" },
+  { name: "Yusuf Arslan", initials: "YA", role: "Shopping & Parcel Pickup", city: "Munich", languages: ["Turkish", "German"], rating: "4.7", reviews: 62, service: "Errands & Personal Assistance", color: "avatar-three" },
+  { name: "Murat Kaya", initials: "MK", role: "Furniture Assembly Specialist", city: "Berlin", languages: ["Turkish", "German"], rating: "4.9", reviews: 75, service: "Assembly & Installation", color: "avatar-three" },
+  { name: "Dmytro Shevchenko", initials: "DS", role: "Furniture & Curtain Installer", city: "Hamburg", languages: ["Ukrainian", "German"], rating: "4.8", reviews: 44, service: "Assembly & Installation", color: "avatar-four" },
+  { name: "Yusuf Arslan", initials: "YA", role: "Painting & DIY Helper", city: "Munich", languages: ["Hindi", "German"], rating: "4.7", reviews: 62, service: "Painting & Home Improvement", color: "avatar-five" },
+  { name: "Kai Fischer", initials: "KF", role: "Painter & Home Improver", city: "Berlin", languages: ["German", "English"], rating: "4.8", reviews: 57, service: "Painting & Home Improvement", color: "avatar-two" },
+  { name: "Omar Haddad", initials: "OH", role: "Event Setup Assistant", city: "Frankfurt", languages: ["Croatian", "German"], rating: "4.8", reviews: 64, service: "Event & Seasonal Help", color: "avatar-five" },
+  { name: "Lena Kovalenko", initials: "LK", role: "Seasonal Garden & Event Helper", city: "Hamburg", languages: ["Ukrainian", "German", "Russian"], rating: "4.9", reviews: 86, service: "Event & Seasonal Help", color: "avatar-four" },
 ];
 
-const serviceNames = ["Taxes & Finance", "Lawyers", "Handymen", "Immigration"];
+const serviceNames = [
+  "Home Repairs & Handyman Services",
+  "Cleaning & Household Tasks",
+  "Garden & Outdoor Services",
+  "Moving & Transport Assistance",
+  "Senior Assistance & Everyday Support",
+  "Pet Services",
+  "Technology & Digital Help",
+  "Tutoring & Learning Support",
+  "Errands & Personal Assistance",
+  "Assembly & Installation",
+  "Painting & Home Improvement",
+  "Event & Seasonal Help",
+];
 const params = new URLSearchParams(window.location.search);
 const requestedService = params.get("service");
 const service = serviceNames.find((name) => name.toLowerCase() === requestedService?.toLowerCase()) || serviceNames[0];
@@ -27,6 +52,12 @@ const languageFilter = document.querySelector("#language-filter");
 
 title.textContent = service;
 document.title = `${service} professionals - Heimly`;
+
+const displayLanguage = document.querySelector(".language-select");
+displayLanguage.value = localStorage.getItem("heimly-display-language") || "English";
+displayLanguage.addEventListener("change", () => {
+  localStorage.setItem("heimly-display-language", displayLanguage.value);
+});
 
 const menuButton = document.querySelector(".menu-button");
 const mobileNav = document.querySelector(".mobile-nav");
